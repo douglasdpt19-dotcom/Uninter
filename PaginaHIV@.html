@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Informação é Prevenção - HIV</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.4;
+      background-color: #f5fdf7;
+      color: #333;
+      height: 100vh;        /* ocupa a altura da tela */
+      overflow: hidden;     /* remove rolagem */
+      display: flex;
+      flex-direction: column;
+    }
+
+    header, footer {
+      background: #2e86ab;
+      color: white;
+      text-align: center;
+      padding: 0.5rem;
+      flex-shrink: 0; /* impede de encolher */
+    }
+
+    nav a {
+      color: white;
+      margin: 0 8px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      flex: 1; /* ocupa espaço restante */
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between; /* distribui seções na tela */
+      padding: 0.5rem;
+      overflow: hidden;
+    }
+
+    section {
+      text-align: center;
+      padding: 0.3rem;
+      font-size: 0.9rem;
+    }
+
+    .hero {
+      background: #a8e6cf;
+      padding: 0.5rem;
+      border-radius: 6px;
+    }
+
+    .destaque {
+      background: #d0f0fd;
+      border-radius: 6px;
+      padding: 0.5rem;
+    }
+
+    h2 {
+      color: #2e86ab;
+      font-size: 1rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .referencias a {
+      color: #2e86ab;
+      font-weight: bold;
+      text-decoration: none;
+      font-size: 0.85rem;
+    }
+
+    .referencias a:hover {
+      text-decoration: underline;
+    }
+
+    footer p {
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 style="font-size:1.2rem;">Informação é Prevenção</h1>
+    <nav>
+      <a href="#prevencao">Prevenção</a>
+      <a href="#diagnostico">Diagnóstico</a>
+      <a href="#tratamento">Tratamento</a>
+      <a href="#preconceito">Combate ao Preconceito</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Viver com HIV não significa viver mal</h2>
+      <p>Com informação, prevenção e respeito é possível ter uma vida longa e saudável.</p>
+    </section>
+
+    <section>
+      <h2>O que é HIV?</h2>
+      <p>O HIV é o vírus da imunodeficiência humana, que ataca o sistema imunológico. Ter HIV não significa ter AIDS. Com tratamento adequado, é possível viver bem e com qualidade de vida.</p>
+    </section>
+
+    <section id="prevencao" class="destaque">
+      <h2>Prevenção</h2>
+      <ul style="list-style:none; padding:0;">
+        <li><strong>Camisinha:</strong> forma simples e eficaz de prevenção.</li>
+        <li><strong>PrEP:</strong> medicamento tomado antes da exposição ao vírus.</li>
+        <li><strong>PEP:</strong> medicamento usado até 72h após exposição de risco.</li>
+      </ul>
+    </section>
+
+    <section id="diagnostico">
+      <h2>Diagnóstico precoce</h2>
+      <p>O teste de HIV é <strong>gratuito, rápido e sigiloso</strong> no SUS. Quanto antes o diagnóstico, melhores as chances de um tratamento eficaz e de uma vida saudável.</p>
+    </section>
+
+    <section id="tratamento" class="destaque">
+      <h2>Tratamento</h2>
+      <p>O SUS oferece tratamento gratuito e universal. Com acompanhamento médico, pessoas que vivem com HIV podem ter uma expectativa de vida semelhante à de quem não tem o vírus.</p>
+    </section>
+
+    <section id="preconceito">
+      <h2>Combate ao preconceito</h2>
+      <p>O preconceito ainda é uma das maiores barreiras no enfrentamento ao HIV. Respeito, empatia e informação são essenciais para acabar com estigmas e garantir direitos a todos.</p>
+    </section>
+
+    <section class="referencias">
+      <h2>Links úteis</h2>
+      <p>Acesse informações confiáveis:</p>
+      <ul style="list-style:none; padding:0;">
+        <li><a href="https://unaids.org.br/" target="_blank">UNAIDS Brasil</a></li>
+        <li><a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/h/hiv-aids" target="_blank">Ministério da Saúde - HIV/AIDS</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Compartilhe informação, não preconceito.</p>
+    <p>&copy; 2025 Projeto Informativo sobre HIV</p>
+  </footer>
+</body>
+</html>
